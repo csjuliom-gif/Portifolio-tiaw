@@ -31,7 +31,7 @@ function App() {
         </Painel>
 
         <Painel id="contato" titulo="Contato">
-          <Contato email={perfil.email} redes={redes} />
+          <Contato email={perfil.email} />
         </Painel>
       </main>
 

@@ -1,36 +1,35 @@
 # Meu Portfólio em React
 
-Atividade 1 da disciplina **Tecnologias para Interfaces de Aplicações Web** (ADS – IFTM Uberaba).
-Página de apresentação pessoal feita com **Vite + React + TypeScript + Tailwind CSS v4**.
+Atividade 1 de Tecnologias para Interfaces de Aplicações Web (ADS - IFTM Uberaba).
+
+Fiz uma página de apresentação usando Vite, React, TypeScript e Tailwind CSS 4. As cores são azul e branco, inspiradas no Cruzeiro.
 
 ![Print da aplicação](print.jpg)
 
 ## Como rodar
 
-```bash
+```
 npm install
 npm run dev
 ```
 
-Depois abra o endereço mostrado no terminal (normalmente http://localhost:5173).
+Depois é só abrir o endereço que aparece no terminal (geralmente http://localhost:5173).
 
-## O que foi feito
+## O que eu fiz
 
-- Dados (perfil, habilidades, projetos, redes) em arrays tipados em `src/dados.ts`, com os tipos em `src/tipos.ts`.
-- Listas renderizadas com `.map()` e `key` (id).
-- Renderização condicional: selo "em andamento" e link "Ver projeto" só aparecem quando existem.
-- Layout responsivo (mobile-first): 1 coluna no celular, 2 no tablet e 3 no desktop; hover nos cards e botões.
-- Imagem com `alt` e títulos em ordem (h1 → h2 → h3).
-- Sem arquivos .css próprios além do `index.css` (só `@import "tailwindcss"`).
+- Os dados ficam em `src/dados.ts` e os tipos em `src/tipos.ts`.
+- As habilidades e os projetos são arrays tipados e aparecem na tela com `.map()` usando o id como `key`.
+- O selo "em andamento" só aparece nos projetos que estão em andamento, e o link "Ver projeto" só aparece se o projeto tiver link.
+- A página é responsiva: 1 coluna no celular, 2 no tablet e 3 no computador. Os cards mudam quando passa o mouse.
+- A foto tem `alt` e os títulos seguem a ordem h1, h2 e h3.
+- O único arquivo CSS é o `index.css`, com o import do Tailwind e as cores criadas no `@theme`.
 
-## Componentes (`src/components`)
+## Componentes
 
-| Componente | O que faz |
-|---|---|
-| `Cabecalho` | Mostra foto, nome (h1), curso, período e os links das redes. |
-| `Painel` | Caixa com título (h2) que embrulha qualquer conteúdo via `children`. |
-| `ListaHabilidades` | Lista as habilidades com um selo colorido por nível (básico/intermediário/avançado). |
-| `GradeProjetos` | Grade responsiva que gera um `CardProjeto` para cada projeto do array. |
-| `CardProjeto` | Card de um projeto (h3), com tecnologias, selo "em andamento" e link condicionais. |
-| `Contato` | Mostra o e-mail e os links das redes sociais. |
-| `Rodape` | Ano e créditos (recebe nome e ano por props). |
+- `Cabecalho`: foto, nome, curso, período e links das redes.
+- `Painel`: caixa com título que recebe o conteúdo pelo `children`. Usei para Sobre, Habilidades, Projetos e Contato.
+- `ListaHabilidades`: lista as habilidades com uma barra mostrando o nível.
+- `GradeProjetos`: monta a grade e cria um `CardProjeto` para cada projeto.
+- `CardProjeto`: card com título, descrição e tecnologias do projeto.
+- `Contato`: mostra meu e-mail.
+- `Rodape`: nome, créditos e ano.
